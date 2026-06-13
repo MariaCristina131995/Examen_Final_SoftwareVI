@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tomato — focused work timer</title>
+  <style>
+    :root {
+      --bg: #fafaf9; --fg: #1c1b1a; --muted: #6b6964; --border: #e6e4e0;
+      --accent: #c96442; --surface: #ffffff;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.55 -apple-system, system-ui, sans-serif; }
+    header, main, footer { max-width: 1080px; margin: 0 auto; padding: 0 32px; }
+    header { display: flex; justify-content: space-between; align-items: center; padding-top: 20px; }
+    .logo { font-weight: 600; font-size: 17px; letter-spacing: -0.01em; }
+    nav a { color: var(--fg); text-decoration: none; margin-left: 24px; font-size: 14px; }
+    nav a:hover { color: var(--accent); }
+    .hero { padding: 96px 0 80px; text-align: center; }
+    .hero h1 { font-size: clamp(44px, 6vw, 76px); line-height: 1.05; letter-spacing: -0.02em; margin: 0 0 20px; max-width: 18ch; margin-inline: auto; }
+    .hero p { color: var(--muted); font-size: 19px; max-width: 52ch; margin: 0 auto 32px; }
+    .cta { display: inline-flex; gap: 12px; }
+    button { font: inherit; cursor: pointer; padding: 12px 22px; border-radius: 8px; }
+    .btn-primary { background: var(--accent); color: white; border: 1px solid var(--accent); font-weight: 500; }
+    .btn-secondary { background: transparent; color: var(--fg); border: 1px solid var(--border); }
+    .features { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; padding: 56px 0 96px; }
+    @media (max-width: 720px) { .features { grid-template-columns: 1fr; } }
+    .feature { padding: 28px; background: var(--surface); border: 1px solid var(--border); border-radius: 12px; }
+    .feature .icon { width: 36px; height: 36px; border-radius: 8px; background: var(--accent); margin-bottom: 16px; opacity: 0.12; }
+    .feature h3 { margin: 0 0 8px; font-size: 17px; letter-spacing: -0.01em; }
+    .feature p { margin: 0; color: var(--muted); font-size: 14px; }
+    .closing { padding: 64px 0 96px; text-align: center; border-top: 1px solid var(--border); }
+    .closing h2 { font-size: 32px; margin: 0 0 12px; letter-spacing: -0.01em; }
+    .closing p { color: var(--muted); margin: 0 0 28px; }
+    footer { padding: 32px; color: var(--muted); font-size: 13px; text-align: center; }
+  </style>
+</head>
+<body>
+<header data-od-id="topnav">
+    <span class="logo">Proyecto final</span>
+    <nav>
+      2026&nbsp; <a href="#pricing">revista</a>
+      <a href="#login">Descubrimiento</a>
+    </nav>
+  </header>
+  <main>  
+    <section class="hero" data-od-id="hero">
+      <h1>Exposición Centroamericana</h1>
+      <p>La Exposición Centroamericana fue un evento histórico realizado en Guatemala en 1897 durante el gobierno de José María Reina Barrios.</p>
+      <div class="cta">
+		  
+		  <p>La Exposición Centroamericana representó uno de los mayores intentos de modernización en Guatemala durante el siglo XIX. Aunque enfrentó dificultades económicas, dejó un importante legado histórico y cultural en el país.</p>
+		<br>
+		  <img 
+			   src="images/Presidente.jpeg"
+			   alt="president"
+			   width="450">
+		  
+		  <p>📍 1851 — Primera Exposición Universal en Londres
+			 📍 1889 — Exposición Universal de París y construcción de la Torre Eiffel
+			  📍 1897 — Exposición Centroamericana en Guatemala</p>
+      </div>
+		<ul>
+		</ul>
+    </section>
+    <section class="features" id="features">
+      <div class="feature" data-od-id="feature-block">
+        <div class="icon"></div>
+        <p>Su objetivo principal era mostrar el progreso del país, especialmente el proyecto del Ferrocarril Interoceánico que conectaría el océano Atlántico con el Pacífico. También buscaba atraer inversionistas extranjeros y demostrar el desarrollo cultural, industrial y arquitectónico de Guatemala.</p>
+      </div>
+      <div class="feature" data-od-id="feature-stats">
+        <div class="icon"></div>
+        <p>La exposición estaba inspirada en las grandes exposiciones universales de Europa, especialmente la de París de 1889. Se construyeron pabellones, edificios, hoteles y espacios culturales en la Ciudad de Guatemala, principalmente en el área que hoy corresponde a la zona 4.</p>
+      </div>
+      <div class="feature" data-od-id="feature-team">
+        <div class="icon"></div>
+        <p>Sin embargo, el evento no tuvo el éxito esperado debido a una fuerte crisis económica causada por la caída internacional del precio del café y los altos gastos del gobierno. Esto provocó problemas políticos y económicos en el país.</p>  
+      </div>
+	
+    </section>
+	  <img
+		   src="images/Palacio.jpeg"
+		   alt="Estructura"
+		   width="650">
+    <p>“Guatemala mostró su modernización al mundo en 1897.”</p>
+    <section class="closing" data-od-id="closing">
+      <h2>Exposiciones Universales</h2>
+      <p>Las Exposiciones Universales son grandes ferias internacionales creadas para mostrar avances tecnológicos, científicos, culturales y artísticos de diferentes países.</p>
+	  <img
+			 src="images/Torre iffel.jpeg"
+			 alt="Torre"
+			 width="450">
+		<p>“Las exposiciones universales impulsaron la innovación mundial.”</p>
+	  <p>La primera exposición universal se realizó en Londres en 1851 dentro del famoso Crystal Palace. Desde entonces, estos eventos han servido para presentar inventos, arquitectura moderna y nuevas ideas al mundo. Muchas estructuras famosas nacieron gracias a estas exposiciones, como la Torre Eiffel construida para la Exposición Universal de París de 1889.
+Estas exposiciones también ayudaron al intercambio cultural entre países y mostraron el progreso industrial y tecnológico de cada época.</p>
+		<div class="panel">
+		<img
+			 src="images/Imagen 2.jpeg"
+			 alt="Estructura 2"
+			 width="350">
+			
+			<img
+				 src="images/Estilo poster.jpeg"
+				 alt="Poster"
+				 width="420">
+			<p>"La Exposición Centroamericana buscaba unir cultura, comercio y tecnología".</p>
+		</div>
+      <button class="btn-primary">Fin</button>
+    </section>
+  </main>
+  <footer>© Maria Cristina
+  </footer>
+	<div>15 junio 2026</div>
+	<div>Proyecto final </div>
+	
+</body>
+</html>
